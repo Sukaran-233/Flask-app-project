@@ -13,6 +13,6 @@ COPY . .
 
 RUN pip install -r requirements.txt
 
-# Set entrypoint to sun our application
+# Set entrypoint to run our application
 
 ENTRYPOINT ["python" , "run.py"]
